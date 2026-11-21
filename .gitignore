@@ -1,0 +1,32 @@
+# dados
+data/
+*/data/
+B/GSE*/
+A/counts_corrected.txt
+outputs/
+*/outputs/
+
+# dados brutos / arquivos grandes
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sh
+
+# nextflow
+nextflow/Participant/work/
+nextflow/Participant/results/
+nextflow/**/work/
+.nextflow*
+execucao_report.html
+execucao_trace.txt
+
+# R / Mac
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.Rapp.history
+.vscode/
+multiqc.log
+multiqc_sources.txt
