@@ -1,4 +1,4 @@
-# Shared transcriptional pathways and candidate hub genes in CDKL5 deficiency disorder and Rett syndrome: linking a clinically accessible tissue to brain organoid models
+# Shared transcriptional pathways in CDKL5 deficiency disorder and Rett syndrome: linking a clinically accessible tissue to brain organoid models
 
 **Citation:** _to be added_
 **DOI:** _to be added_
