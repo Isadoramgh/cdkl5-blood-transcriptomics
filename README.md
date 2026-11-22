@@ -1,6 +1,5 @@
 # Shared transcriptional pathways in CDKL5 deficiency disorder and Rett syndrome: linking a clinically accessible tissue to brain organoid models
 
-**Citation:** _to be added_
 **DOI:** _to be added_
 
 This repository contains the code for the three panels of the article, A, B and C. Panel A is the blood transcriptome of a participant carrying the CDKL5 variant p.(Val132Phe), a Rett syndrome (RTT) cohort (GSE198856) and a cohort of healthy participants (GSE234297). Panel B is the brain organoid cohorts, CDD organoids (GSE319077) and RTT organoids (GSE318601), each analyzed as a separate panel. Panel C is the integration between Panel A and Panel B.
