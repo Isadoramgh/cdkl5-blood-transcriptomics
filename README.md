@@ -1,4 +1,4 @@
-# Shared transcriptional pathways in CDKL5 deficiency disorder and Rett syndrome: linking a clinically accessible tissue to brain organoid models
+# Benchmarking Blood Transcriptomics in Mosaic CDKL5 Deficiency Disorder against Rett Syndrome Brain Organoids
 
 **DOI:** _to be added_
 
